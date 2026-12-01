@@ -1,14 +1,5 @@
 # Kusina Express
 
-Responsive Filipino cloud-kitchen website with Geist typography, food photography, category filters and menu search.
-
-Live site: https://kusina-express-menu.erwinsuperable.chatgpt.site
-
-## Preview
-Open `Kusina-Express-Standalone.html` in a browser. Images, fonts and scripts are embedded for offline use.
-
-For the editable website, run `python3 -m http.server 8000 --directory dist`, then visit http://localhost:8000.
-
 ## Edit
 - `dist/index.html`: page structure and wording.
 - `dist/styles.css`: responsive layout, colours, plate shadows and motion.
