@@ -1,6 +1,6 @@
 from pathlib import Path
 import base64,json,re,urllib.request,zipfile
-root=Path(__file__).parent/'dist';out=root.parent.parent/'Kusina-Express-Standalone.html'
+root=Path(__file__).parent/'dist';out=root.parent.parent/'kusinaexpress.html'
 css=(root/'styles.css').read_text();url=re.search(r"@import url\('([^']+)'\);",css).group(1);fonts=urllib.request.urlopen(url).read().decode()
 for u in set(re.findall(r'url\((https://[^)]+)\)',fonts)):
  data=urllib.request.urlopen(u).read();fonts=fonts.replace(u,'data:font/'+('woff2' if u.endswith('.woff2') else 'ttf')+';base64,'+base64.b64encode(data).decode())
